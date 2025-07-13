@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "HeyInterns1",
+    "slug": "HeyInterns1",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "heyinterns1",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.dev016.HeyInterns1"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      
+      "router": {},
+      "eas": {
+        "projectId": "69a46781-f3c4-4ccc-be0a-efa474044d5e",
+        "webClientId": "980166204845-a00hvvpohmsj6i27hcnqg3nngo5raog5.apps.googleusercontent.com",
+      "androidClientId": "980166204845-g53ofssh479t5r11sghrqkdkcfb7qot4.apps.googleusercontent.com"
+      }
+    }
+  }
+}

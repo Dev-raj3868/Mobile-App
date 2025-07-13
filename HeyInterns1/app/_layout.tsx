@@ -1,0 +1,14 @@
+// app/_layout.tsx
+import { Slot } from 'expo-router';
+import { Provider as PaperProvider } from 'react-native-paper';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+
+export default function Layout() {
+  return (
+    <SafeAreaProvider>
+      <PaperProvider>
+        <Slot />
+      </PaperProvider>
+    </SafeAreaProvider>
+  );
+}

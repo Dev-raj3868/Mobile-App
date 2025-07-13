@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "980166204845",
+    "project_id": "astute-heaven-430506-f2",
+    "storage_bucket": "astute-heaven-430506-f2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980166204845:android:567384bde33487584c1524",
+        "android_client_info": {
+          "package_name": "com.dev016.HeyInterns1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "980166204845-g53ofssh479t5r11sghrqkdkcfb7qot4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dev016.HeyInterns1",
+            "certificate_hash": "5e8f16062ea3cd2c4a00547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "980166204845-qnd6cmdua5hv1k3mv61gnha3r1tr5pb2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABgL2JC0MbVHlSbIdtAue3s4ZzamTsjFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "980166204845-a00hvvpohmsj6i27hcnqg3nngo5raog5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
